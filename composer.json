@@ -1,0 +1,33 @@
+{
+    "name": "nelsonrojasn/nofp-mini",
+    "description": "A ultra-minimal command-based micro-framework for PHP.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "NoFP\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NoFP\\Tests\\": "tests/"
+        }
+    },
+    "require-dev": {
+        "pestphp/pest": "^2.0"
+    },
+    "scripts": {
+        "test": "vendor/bin/pest",
+        "test:coverage": "vendor/bin/pest --coverage"
+    },
+    "config": {
+        "sort-packages": true,
+        "optimize-autoloader": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
