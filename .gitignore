@@ -1,0 +1,67 @@
+# ============================================
+# Composer / PHP
+# ============================================
+/vendor/
+composer.lock
+
+# ============================================
+# Pest / PHPUnit / Coverage
+# ============================================
+/coverage/
+.phpunit.result.cache
+.pest.php
+.pest.cache
+
+# ============================================
+# Cache / Logs
+# ============================================
+/.cache/
+/tmp/
+/log/
+/logs/
+/*.log
+
+# ============================================
+# IDEs & Editors
+# ============================================
+# PhpStorm
+.idea/
+
+# VSCode
+.vscode/
+
+# Vim / Emacs
+*.swp
+*.swo
+*~
+
+# ============================================
+# OS files
+# ============================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ============================================
+# Build / Dist
+# ============================================
+/node_modules/
+/dist/
+/build/
+/public/build/
+/public/storage/
+
+# ============================================
+# Environment files (do NOT commit sensitive info)
+# ============================================
+.env
+.env.*
